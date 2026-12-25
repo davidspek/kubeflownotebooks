@@ -30,4 +30,4 @@ statsmodels==0.13.2
 sympy==1.10.1
 tables==3.7.0
 vincent==0.4.4
-xlrd==2.0.1
+xlrd==2.0.2
